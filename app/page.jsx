@@ -280,8 +280,9 @@ export default function Home() {
         <section className="booking" id="booking">
           <div className="booking-inner">
             <div>
+              <p className="eyebrow">预计到店：明天 09:30</p>
               <h2>给毛孩子约一个舒服的洗护时间。</h2>
-              <p>营业时间 10:00 至 20:00，建议提前一天预约。可电话咨询宠物体型、毛结和造型需求。</p>
+              <p>营业时间 10:00 至 20:00，已为您预留明天 09:30 到店。可电话咨询宠物体型、毛结和造型需求。</p>
             </div>
             <a className="button" href="tel:13800000000">
               电话预约 138 0000 0000
